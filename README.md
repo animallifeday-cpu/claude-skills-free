@@ -133,12 +133,11 @@ cp claude-skills-free/skills/*.md ~/.claude/skills/
 
 ## Want More?
 
-These 50 are free samples from our full library of **2,300+ tested skills**.
+These 50 are free samples from our full library of **2,400 skills** (845 verified, 1,555 free community).
 
-- 🔍 **Browse all 2,300+ skills**: [clskills.in/browse](https://clskills.in/browse)
-- 📘 **Free 40-page Claude Guide**: [clskills.in/guide](https://clskills.in/guide)
-- ⚡ **120 Tested Prompt Codes**: [clskills.in/cheat-sheet](https://clskills.in/cheat-sheet)
-- 📦 **Curated Bundles ($5)**: [clskills.in/bundles](https://clskills.in/bundles)
+- 🔍 **Browse all 2,400 skills**: [clskillshub.com/browse](https://clskillshub.com/browse)
+- 📘 **Free 40-page Claude Guide**: [clskillshub.com/guide](https://clskillshub.com/guide)
+- ⚡ **Claude Work Kit**: [clskillshub.com/work-kit](https://clskillshub.com/work-kit)
 
 ## Contributing
 
@@ -150,4 +149,4 @@ MIT — use these skills however you want.
 
 ---
 
-Made by [Samarth Bhamare](https://clskills.in) · [CLSkills.in](https://clskills.in)
+Made by [Samarth Bhamare](https://clskillshub.com) · [CLSkills](https://clskillshub.com)
